@@ -1,0 +1,9 @@
+# LinkedIn Job Scraper - dependencies
+# Use a venv: python -m venv venv && venv\Scripts\activate (Windows)
+
+playwright>=1.40
+openpyxl>=3.1
+pandas>=2.0
+python-dotenv>=1.0
+requests>=2.28
+beautifulsoup4>=4.12
